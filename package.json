@@ -1,0 +1,29 @@
+{
+  "name": "playwright-api-testing-framework",
+  "version": "1.0.0",
+  "description": "Production-grade API testing framework — Playwright APIRequestContext + TypeScript + AJV schema validation",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:users": "playwright test tests/users/",
+    "test:auth": "playwright test tests/auth/",
+    "test:contract": "playwright test tests/contract/",
+    "test:e2e": "playwright test tests/e2e/",
+    "test:negative": "playwright test tests/negative/",
+    "report:allure": "allure generate allure-results --clean -o allure-report && allure open allure-report",
+    "report:html": "playwright show-report",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.3.0",
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.2",
+    "allure-playwright": "^3.0.5",
+    "typescript": "^5.7.2"
+  }
+}
